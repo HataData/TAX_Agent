@@ -1,0 +1,16 @@
+# 忽略 Python 虛擬環境
+venv/
+.venv/
+
+# 忽略本地輸出資料夾 (包含 AI 分析報告與 JSON)
+output/
+uploads/
+
+# 忽略 Python 快取與環境變數
+__pycache__/
+*.pyc
+.env
+
+# 忽略 IDE 設定
+.vscode/
+.idea/
